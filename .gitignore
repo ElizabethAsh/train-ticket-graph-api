@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+
+# Assignment brief is kept locally only
+*.pdf
+
+.DS_Store

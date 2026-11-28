@@ -1,0 +1,18 @@
+{
+  // Type-checking config for source AND tests (used by the editor and `npm run typecheck`).
+  // It never emits, so it deliberately sets no rootDir/outDir; see tsconfig.build.json for the build.
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["src", "tests"]
+}
